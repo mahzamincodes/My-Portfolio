@@ -37,7 +37,7 @@ const socialLinks = [
     },
     {
         name: "LinkedIn",
-        url: "https://www.linkedin.com/in/rimon-khan-23877b275/",
+        url: "https://www.linkedin.com/in/mahzamin-khan-23877b275/",
         icon: "linkedin",
     },
     {
@@ -68,7 +68,7 @@ export default function Footer() {
                         href="#home"
                         className="text-xl font-bold tracking-tight text-foreground transition-colors hover:text-primary"
                     >
-                        Mahzamin <span className="text-primary">Khan.</span>
+                        Mahzamin <span className="text-primary">Khan</span>
                     </a>
 
                     {/* Social Links */}

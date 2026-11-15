@@ -2,7 +2,13 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Mail, CodeXml, MapPin, ArrowUpRight } from "lucide-react";
+import {
+    Mail,
+    CodeXml,
+    MapPin,
+    ArrowUpRight,
+    Phone,
+} from "lucide-react";
 
 export default function Contact() {
     return (
@@ -71,7 +77,9 @@ export default function Contact() {
 
                         {/* Contact Information */}
                         <div className="mt-12 border-t border-border pt-8">
-                            <div className="flex flex-col items-center justify-center gap-6 sm:flex-row sm:gap-10">
+                            <div className="flex flex-col items-center justify-center gap-6 sm:flex-row sm:gap-10 sm:flex-wrap">
+
+                                {/* Email */}
                                 <a
                                     href="mailto:mdrimonkhan765@gmail.com"
                                     className="group flex items-center gap-3 text-sm text-muted-foreground transition-colors hover:text-primary"
@@ -90,6 +98,28 @@ export default function Contact() {
                                     </span>
                                 </a>
 
+                                {/* WhatsApp */}
+                                <a
+                                    href="https://wa.me/8801793740748"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="group flex items-center gap-3 text-sm text-muted-foreground transition-colors hover:text-primary"
+                                >
+                                    <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
+                                        <Phone size={18} />
+                                    </span>
+
+                                    <span className="text-left">
+                                        <span className="block text-xs text-muted-foreground">
+                                            WhatsApp
+                                        </span>
+                                        <span className="font-medium text-foreground">
+                                            01793740748
+                                        </span>
+                                    </span>
+                                </a>
+
+                                {/* Location */}
                                 <div className="flex items-center gap-3 text-sm">
                                     <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 text-primary">
                                         <MapPin size={18} />
@@ -100,7 +130,7 @@ export default function Contact() {
                                             Location
                                         </span>
                                         <span className="font-medium text-foreground">
-                                            Shibchar, Madaripur, Bangladesh
+                                            Dhaka, Bangladesh
                                         </span>
                                     </span>
                                 </div>

@@ -3,7 +3,10 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X } from "lucide-react";
+import { Menu, X, FileText, Download } from "lucide-react";
+
+const RESUME_URL =
+    "https://drive.google.com/file/d/1Ge56nLo8IxM-_vN8FTDlj4g7cjE53XCD/view";
 
 const navLinks = [
     { href: "#home", label: "Home" },
@@ -38,7 +41,6 @@ export default function Navbar() {
     return (
         <nav className="fixed top-0 right-0 left-0 z-50 border-b border-border/60 bg-background/85 shadow-sm shadow-black/5 backdrop-blur-xl">
             <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-10">
-
                 {/* Logo / Name */}
                 <div className="flex items-center">
                     <a
@@ -51,22 +53,35 @@ export default function Navbar() {
                 </div>
 
                 {/* Desktop Navigation */}
-                <div className="hidden items-center gap-7 md:flex lg:gap-9">
+                <div className="hidden items-center gap-3 md:flex lg:gap-4">
                     {navLinks.map((link) => (
                         <a
                             key={link.href}
                             href={link.href}
-                            className="group relative py-2 text-sm font-medium text-muted-foreground transition-colors duration-300 hover:text-primary lg:text-base"
+                            className="group relative rounded-lg px-3 py-2 text-sm font-medium text-muted-foreground transition-all duration-300 ease-out hover:-translate-y-1 hover:scale-[1.04] hover:bg-primary/10 hover:text-primary hover:shadow-[0_5px_15px_rgba(59,130,246,0.12)] active:translate-y-0 active:scale-95 lg:px-3.5 lg:text-base"
                         >
                             {link.label}
 
-                            <span className="absolute bottom-0 left-0 h-0.5 w-0 rounded-full bg-primary transition-all duration-300 group-hover:w-full" />
+                            {/* Animated Underline */}
+                            <span className="absolute bottom-1 left-3 right-3 h-0.5 origin-left scale-x-0 rounded-full bg-primary transition-transform duration-300 ease-out group-hover:scale-x-100" />
                         </a>
                     ))}
                 </div>
 
-                {/* Mobile Menu Toggle */}
-                <div className="flex items-center">
+                {/* Resume Button & Mobile Menu Toggle */}
+                <div className="flex items-center gap-3">
+                    {/* Desktop Resume Button */}
+                    <a
+                        href={RESUME_URL}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="hidden items-center gap-2 rounded-lg bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md md:inline-flex"
+                    >
+                        <FileText className="h-4 w-4" />
+                        My Resume
+                    </a>
+
+                    {/* Mobile Menu Toggle */}
                     <button
                         aria-label={isMobileMenuOpen ? "Close menu" : "Open menu"}
                         aria-expanded={isMobileMenuOpen}
@@ -105,12 +120,24 @@ export default function Navbar() {
                                         duration: 0.3,
                                         delay: index * 0.05,
                                     }}
-                                    className="rounded-lg px-4 py-3 text-xl font-medium text-foreground transition-colors hover:bg-primary/10 hover:text-primary"
+                                    className="rounded-lg px-4 py-3 text-xl font-medium text-foreground transition-all duration-300 hover:translate-x-1 hover:bg-primary/10 hover:text-primary active:scale-[0.98]"
                                 >
                                     {link.label}
                                 </motion.a>
                             ))}
                         </div>
+
+                        {/* Mobile Resume Button */}
+                        <a
+                            href={RESUME_URL}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            onClick={closeMenu}
+                            className="flex w-full items-center justify-center gap-2 rounded-lg bg-primary px-5 py-3.5 font-semibold text-primary-foreground shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md"
+                        >
+                            <Download className="h-5 w-5" />
+                            View My Resume
+                        </a>
 
                         {/* Social Links */}
                         <div className="mt-auto border-t border-border pt-6">
