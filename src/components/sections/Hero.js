@@ -11,7 +11,7 @@ import {
 } from "react-icons/fa";
 
 const RESUME_URL =
-    "https://drive.google.com/file/d/1wVSkwaFkAwoVYHiWWwN3YTGGNCMI_6SP/view?usp=sharing";
+    "https://drive.google.com/uc?export=download&id=1wVSkwaFkAwoVYHiWWwN3YTGGNCMI_6SP";
 
 const socialLinks = [
     {
@@ -74,8 +74,6 @@ const Hero = () => {
 
                         <a
                             href={RESUME_URL}
-                            target="_blank"
-                            rel="noopener noreferrer"
                             className="inline-flex items-center gap-2 rounded-lg bg-primary px-6 py-3 font-semibold text-white shadow-lg shadow-primary/20 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-primary/30"
                         >
                             <Download size={19} />
