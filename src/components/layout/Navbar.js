@@ -6,7 +6,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, FileText, Download } from "lucide-react";
 
 const RESUME_URL =
-    "https://drive.google.com/file/d/1wVSkwaFkAwoVYHiWWwN3YTGGNCMI_6SP/view?usp=sharing";
+    "https://drive.google.com/file/d/1FZuFz3UWQNbsc9l3Xu5za3-RqqBJ3evQ/view?usp=drive_link";
 
 const navLinks = [
     { href: "#home", label: "Home" },

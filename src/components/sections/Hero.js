@@ -11,7 +11,7 @@ import {
 } from "react-icons/fa";
 
 const RESUME_URL =
-    "https://drive.google.com/uc?export=download&id=1wVSkwaFkAwoVYHiWWwN3YTGGNCMI_6SP";
+    "https://drive.google.com/uc?export=download&id=1FZuFz3UWQNbsc9l3Xu5za3-RqqBJ3evQ";
 
 const socialLinks = [
     {
