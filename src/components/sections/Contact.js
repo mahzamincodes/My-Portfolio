@@ -49,7 +49,7 @@ export default function Contact() {
                         {/* Contact Buttons */}
                         <div className="flex flex-col justify-center gap-4 sm:flex-row">
                             <a
-                                href="mailto:mdrimonkhan765@gmail.com"
+                                href="mailto:mahzaminkhan1@gmail.com"
                                 className="group inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-7 py-3.5 text-base font-semibold text-primary-foreground shadow-lg shadow-primary/20 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-primary/30"
                             >
                                 <Mail size={19} />
@@ -81,7 +81,7 @@ export default function Contact() {
 
                                 {/* Email */}
                                 <a
-                                    href="mailto:mdrimonkhan765@gmail.com"
+                                    href="mailto:mahzaminkhan1@gmail.com"
                                     className="group flex items-center gap-3 text-sm text-muted-foreground transition-colors hover:text-primary"
                                 >
                                     <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
@@ -93,7 +93,7 @@ export default function Contact() {
                                             Email
                                         </span>
                                         <span className="font-medium text-foreground">
-                                            mdrimonkhan765@gmail.com
+                                            mahzaminkhan1@gmail.com
                                         </span>
                                     </span>
                                 </a>
